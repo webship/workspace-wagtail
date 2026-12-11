@@ -1,0 +1,13 @@
+{
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  ".ddev.site (the admin at /admin/), its mail caught at https://": ".ddev.site (لوحة الإدارة على /admin/)، وبريده يُلتقط على https://",
+  "\"` runs manage.py in the container,": "\"` يشغّل manage.py في الحاوية،",
+  "` says what the site is and lists its accounts; `--run \"": "` يبيّن ماهية الموقع ويسرد حساباته؛ و`--run \"",
+  "` sets up webship-js with the Wagtail step pack; `--run` runs the suite.": "` يجهّز webship-js مع حزمة خطوات Wagtail؛ ويشغّل `--run` مجموعة الاختبارات.",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "`bash cmd-tools-wagtail-manage.sh": "`bash cmd-tools-wagtail-manage.sh",
+  "`bash cmd-wagtail-project.sh": "`bash cmd-wagtail-project.sh",
+  "run in production by uWSGI in the web container of a generic DDEV project with PostgreSQL, at https://": "يعمل في وضع الإنتاج بواسطة uWSGI في حاوية الويب لمشروع DDEV عام مع PostgreSQL، على https://",
+  "Wagtail": "Wagtail",
+  "A builder for Wagtail sites (a new project, or the Bakery demo with its content), and the manage.py tool": "منشئ لمواقع Wagtail (مشروع جديد، أو عرض Bakery التجريبي مع محتواه)، وأداة manage.py"
+}

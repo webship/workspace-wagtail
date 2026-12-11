@@ -1,0 +1,11 @@
+[
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):",
+  ".ddev.site (the admin at /admin/), its mail caught at https://",
+  "\"` runs manage.py in the container,",
+  "` says what the site is and lists its accounts; `--run \"",
+  "` sets up webship-js with the Wagtail step pack; `--run` runs the suite.",
+  "`bash cmd-tools-testing.sh",
+  "`bash cmd-tools-wagtail-manage.sh",
+  "`bash cmd-wagtail-project.sh",
+  "run in production by uWSGI in the web container of a generic DDEV project with PostgreSQL, at https://"
+]
