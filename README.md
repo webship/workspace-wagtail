@@ -1,5 +1,9 @@
 # @webship.co/workspace-wagtail
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-wagtail) · [GitHub](https://github.com/webship/workspace-wagtail) · [Issues](https://github.com/webship/workspace-wagtail/issues) · [Releases](https://github.com/webship/workspace-wagtail/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/wagtail) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Wagtail for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder that makes a real
 Wagtail site in containers (a new project made with `wagtail start`, or the official Wagtail Bakery demo with its
 content, at the current Wagtail release or the long-term-support one, run in production by uWSGI with PostgreSQL),
@@ -19,7 +23,7 @@ plugin's projects: a generic project whose web container runs the site as a daem
 tool sending the project's address to the site's port. Where the Django plugin runs Django's development server, this
 one runs the site the way the Wagtail Bakery demo's production image does: uWSGI, with DEBUG off.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
@@ -28,6 +32,8 @@ bash core/scripts/plugins.sh --activate wagtail --with-needs                    
 bash core/scripts/plugins.sh --install wagtail                                      # commands, functions, args, AI items
 bash core/scripts/plugins.sh --configure wagtail                                    # nothing to configure: it has no settings file
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require wagtail --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is idempotent.
 `--uninstall` removes what it placed; an AI item you edited stays. `--remove wagtail` then takes the package out of
@@ -104,6 +110,19 @@ shape of the reference and changes only this:
 
 No public domain, no hosted service and no account anywhere: the site answers at `https://<name>.ddev.site` through
 the container tool's router.
+
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of Wagtail (the build makes them with its own tools).
+
+| User | Role in Wagtail | What they can do |
+| --- | --- | --- |
+| `administrator` | superuser | Everything |
+| `editor` | group Editors | Adds and edits pages, submits for moderation |
+| `moderator` | group Moderators | Also publishes, locks, reviews |
+| `member` | (no group) | No admin access |
+
+Roles as Wagtail documents them: https://guide.wagtail.org/en-latest/how-to-guides/manage-users-and-roles/
 
 ## The commands
 
